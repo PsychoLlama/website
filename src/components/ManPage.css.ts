@@ -1,12 +1,12 @@
 import { style } from '@vanilla-extract/css';
 import { theme } from '../theme.css';
 
-export const page = style({
+export const page: string = style({
   padding: '0.5rem 1rem',
   lineHeight: '1.4rem',
 });
 
-export const title = style({
+export const title: string = style({
   display: 'flex',
   justifyContent: 'space-between',
   flexGrow: 1,
@@ -34,7 +34,7 @@ export const title = style({
   },
 });
 
-export const subheading = style({
+export const subheading: string = style({
   color: theme.color.magenta,
   fontSize: 'inherit',
   fontWeight: 'normal',
@@ -48,7 +48,7 @@ export const subheading = style({
   },
 });
 
-export const link = style({
+export const link: string = style({
   color: theme.color.yellow,
   textDecoration: 'none',
 
@@ -59,7 +59,7 @@ export const link = style({
   },
 });
 
-export const paragraph = style({
+export const paragraph: string = style({
   color: theme.color.text,
   margin: 0,
   marginLeft: '4rem',
@@ -78,7 +78,7 @@ export const paragraph = style({
   },
 });
 
-export const list = style({
+export const list: string = style({
   color: theme.color.text,
   padding: 0,
   margin: 0,
@@ -100,7 +100,7 @@ export const list = style({
   },
 });
 
-export const listItem = style({
+export const listItem: string = style({
   marginLeft: '1rem',
 
   '@media': {
@@ -111,12 +111,12 @@ export const listItem = style({
   },
 });
 
-export const divider = style({
+export const divider: string = style({
   margin: '2rem 4rem',
   border: `1px dashed ${theme.color.text}`,
 });
 
-export const code = style({
+export const code: string = style({
   backgroundColor: 'rgba(255, 255, 255, 0.1)',
   color: theme.color.blue,
   padding: '0.1rem 0.2rem',
@@ -124,7 +124,7 @@ export const code = style({
   fontFamily: 'inherit',
 });
 
-export const dl = style({
+export const dl: string = style({
   margin: '2rem 4rem',
   marginRight: 0,
   display: 'grid',
@@ -140,7 +140,7 @@ export const dl = style({
   },
 });
 
-export const dt = style({
+export const dt: string = style({
   color: theme.color.cyan,
 
   selectors: {
@@ -150,7 +150,7 @@ export const dt = style({
   },
 });
 
-export const dd = style({
+export const dd: string = style({
   margin: 0,
   maxWidth: '50rem',
 

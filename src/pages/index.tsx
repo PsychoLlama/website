@@ -13,13 +13,13 @@ import {
   DefinitionDescription,
 } from '../components/ManPage';
 
-export const Head = () => (
+export const Head = (): React.ReactElement => (
   <>
     <title>About | PsychoLlama</title>
   </>
 );
 
-export default function AboutMe() {
+export default function AboutMe(): React.ReactElement {
   return (
     <TmuxShell currentPage="/">
       <ManPage>

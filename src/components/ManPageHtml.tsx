@@ -6,7 +6,7 @@ import { Title, Subheading, Paragraph, Anchor } from './ManPage';
 export default function ManPageHtml(props: {
   node: HtmlAstNode | Array<HtmlAstNode>;
   section: string;
-}) {
+}): React.ReactNode {
   const { node, section } = props;
   const render = (node: HtmlAstNode | Array<HtmlAstNode>) => (
     <ManPageHtml {...props} node={node} />
