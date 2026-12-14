@@ -11,7 +11,7 @@ export default function TmuxShell({
 }: {
   children: React.ReactNode;
   currentPage?: string;
-}) {
+}): React.ReactElement {
   const data: Queries.BuildDetailsQuery = useStaticQuery(graphql`
     query BuildDetails {
       site {

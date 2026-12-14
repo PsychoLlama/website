@@ -8,6 +8,8 @@
     "jsx": "preserve",
     "isolatedModules": true,
     "noEmit": true,
+    "declaration": true,
+    "isolatedDeclarations": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "skipLibCheck": true,

@@ -2,7 +2,7 @@ import React from 'react';
 import TmuxShell from '../components/TmuxShell';
 import * as styles from './_404.css';
 
-export default function BlameMongoDb() {
+export default function BlameMongoDb(): React.ReactElement {
   return (
     <TmuxShell>
       <div className={styles.container}>

@@ -1,7 +1,7 @@
 import { style } from '@vanilla-extract/css';
 import { theme } from '../theme.css';
 
-export const container = style({
+export const container: string = style({
   minHeight: '100vh',
   display: 'flex',
   flexDirection: 'column',
@@ -10,7 +10,7 @@ export const container = style({
   fontSize: '16px',
 });
 
-export const navigation = style({
+export const navigation: string = style({
   padding: '0.5rem',
   color: theme.color.green,
   display: 'flex',
@@ -19,7 +19,7 @@ export const navigation = style({
   backgroundColor: theme.color.background,
 });
 
-export const navItem = style({
+export const navItem: string = style({
   margin: '0 1ch',
 
   '::before': {
@@ -38,7 +38,7 @@ export const navItem = style({
   },
 });
 
-export const revision = style({
+export const revision: string = style({
   margin: 0,
 
   '::before': {
@@ -56,7 +56,7 @@ export const revision = style({
   },
 });
 
-export const navLink = style({
+export const navLink: string = style({
   cursor: 'pointer',
   borderBottom: '1px solid transparent',
   color: 'inherit',
@@ -69,7 +69,7 @@ export const navLink = style({
   },
 });
 
-export const links = style({
+export const links: string = style({
   padding: 0,
   margin: 0,
   listStyleType: 'none',
@@ -77,7 +77,7 @@ export const links = style({
   counterSet: 'nav-link -1',
 });
 
-export const githubLink = style({
+export const githubLink: string = style({
   cursor: 'pointer',
   borderBottom: '1px solid transparent',
   color: 'inherit',
