@@ -1,0 +1,19 @@
+# Gatsby and its plugins import packages they don't declare. Use a flat
+# `node_modules` so those still resolve.
+nodeLinker: hoisted
+
+# Only `sharp` needs its install script, which downloads libvips. The others
+# resolve prebuilt binaries from optional dependencies, print messages, or (in
+# Gatsby's case) refresh API metadata it already bundles.
+allowBuilds:
+  '@parcel/watcher': false
+  core-js: false
+  core-js-pure: false
+  es5-ext: false
+  esbuild: false
+  gatsby: false
+  gatsby-cli: false
+  lmdb: false
+  msgpackr-extract: false
+  sharp: true
+  workerd: false
