@@ -53,7 +53,7 @@ importers:
         version: 6.16.0(gatsby@5.16.1(@typescript/typescript6@6.0.2)(babel-eslint@10.1.0(eslint@10.17.0(supports-color@10.0.0))(supports-color@10.0.0))(csso@4.2.0)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.0.0)(type-fest@0.21.3))(supports-color@10.0.0)
       globals:
         specifier: ^17.0.0
-        version: 17.15.0
+        version: 17.15.1
       prettier:
         specifier: ^3.4.2
         version: 3.10.3
@@ -3945,8 +3945,8 @@ packages:
     resolution: {integrity: sha512-AhO5QUcj8llrbG09iWhPU2B204J1xnPeL8kQmVorSsy+Sjj1sk8gIyh6cUocGmH4L0UuhAJy+hJMRA4mgA4mFQ==}
     engines: {node: '>=8'}
 
-  globals@17.15.0:
-    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -11729,7 +11729,7 @@ snapshots:
     dependencies:
       type-fest: 0.20.2
 
-  globals@17.15.0: {}
+  globals@17.15.1: {}
 
   globalthis@1.0.4:
     dependencies:
