@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/fira-code':
-        specifier: ^5.3.0
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       classnames:
         specifier: ^2.5.1
         version: 2.5.1
@@ -996,8 +996,8 @@ packages:
   '@expo/sudo-prompt@9.3.2':
     resolution: {integrity: sha512-HHQigo3rQWKMDzYDLkubN5WQOYXJJE2eNqIQC2axC2iO3mHdwnIR7FgZVvHWtBwAdzBgAP0ECp8KqS8TiMKvgw==}
 
-  '@fontsource-variable/fira-code@5.3.1':
-    resolution: {integrity: sha512-oAo260uOuppbU9jM3fHISk7EFMiV2Rl9s1Lfd5NGVS9yJIUAjdtraTTz1iCL/glrum7T8oWOuiqj2MnoSdBIrg==}
+  '@fontsource-variable/fira-code@6.0.0':
+    resolution: {integrity: sha512-6yS7zdMQs6fr6b9WijMYj0nm2c0T9diKzkVU+7L2xfdfcqHp31IE2tnjU2Tqu1fK84WUYFs9xDQ/tTWH//tKsA==}
 
   '@gatsbyjs/parcel-namer-relative-to-cwd@2.16.1':
     resolution: {integrity: sha512-9JXf7mDe1N/CHNnRaQab0b/vrrNh2kS2eKb1JQ0ahINvBvjUJ0UPTMUr4gvf9jLmJo6s9dg7VeHKCp7RKUhLSA==}
@@ -7809,7 +7809,7 @@ snapshots:
 
   '@expo/sudo-prompt@9.3.2': {}
 
-  '@fontsource-variable/fira-code@5.3.1': {}
+  '@fontsource-variable/fira-code@6.0.0': {}
 
   '@gatsbyjs/parcel-namer-relative-to-cwd@2.16.1(@parcel/core@2.8.3)':
     dependencies:
